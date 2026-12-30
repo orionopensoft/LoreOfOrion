@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. The Spheres of Orion/3. Propiti.md",
+                "file": "4. The Spheres of Orion/1. Spoudrak.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3. Propiti"
+              "title": "1. Spoudrak"
+            }
+          },
+          {
+            "id": "f64b21c68327eea5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. Story of the Spheres/1. Founding of Lomissum.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1. Founding of Lomissum"
             }
           }
         ]
@@ -193,25 +210,25 @@
   },
   "active": "33ed9cdfb5ab4e28",
   "lastOpenFiles": [
-    "4. The Spheres of Orion/3. Propiti/3. Votdare.md",
     "4. The Spheres of Orion/3. Propiti.md",
+    "4. The Spheres of Orion/1. Spoudrak.md",
+    "1. Story of the Spheres/1. Founding of Lomissum.md",
+    "4. The Spheres of Orion/3. Propiti/1. Kapia.md",
+    "2. Pantheon of Patrons and Eldritch/1. The Patrons.md",
+    "1. Story of the Spheres/4. Charge of the Patrons.md",
+    "1. Story of the Spheres/2. War of the Conquerors.md",
+    "4. The Spheres of Orion/3. Propiti/3. Votdare.md",
     "1. Story of the Spheres/3. The Five Spheres.md",
     "2. Pantheon of Patrons and Eldritch/3. The Titan's Guard.md",
     "2. Pantheon of Patrons and Eldritch/2. The Eldritch Entities.md",
-    "2. Pantheon of Patrons and Eldritch/1. The Patrons.md",
-    "4. The Spheres of Orion/1. Spoudrak.md",
     "4. The Spheres of Orion/4. Tahlmarbh.md",
     "4. The Spheres of Orion/2. Spougig.md",
     "Notes/Story of Lomissum.md",
     "4. The Spheres of Orion/3. Propiti/2. Iucall.md",
-    "4. The Spheres of Orion/3. Propiti/1. Kapia.md",
     "4. The Spheres of Orion/4. Tahlmarbh",
     "4. The Spheres of Orion/2. Spougig",
     "4. The Spheres of Orion/1. Spoudrak",
     "4. The Spheres of Orion/3. Propiti",
-    "1. Story of the Spheres/1. Founding of Lomissum.md",
-    "1. Story of the Spheres/2. War of the Conquerors.md",
-    "1. Story of the Spheres/4. Charge of the Patrons.md",
     "Notes",
     "3. Planes of Lomissum/5. Saoghuth.md",
     "4. The Spheres of Orion/5. Morneta.md",
