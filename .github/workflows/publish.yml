@@ -1,0 +1,24 @@
+name: Publish Spheres of Orion
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Request a verified Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.SPHERES_ACTIONS_TOKEN }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::error::Set the SPHERES_ACTIONS_TOKEN repository secret in LoreOfOrion."
+            exit 1
+          fi
+          gh workflow run pages.yml --repo orionopensoft/SpheresOfOrion --ref main -f publish=true
+          echo "Requested publication for $GITHUB_SHA. Check [Pages runs](https://github.com/orionopensoft/SpheresOfOrion/actions/workflows/pages.yml)." >> "$GITHUB_STEP_SUMMARY"
