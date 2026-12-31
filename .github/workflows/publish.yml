@@ -14,10 +14,10 @@ jobs:
     steps:
       - name: Request a verified Pages deployment
         env:
-          GH_TOKEN: ${{ secrets.SPHERES_ACTIONS_TOKEN }}
+          GH_TOKEN: ${{ secrets.SPHERES_ACTION_TOKEN }}
         run: |
           if [[ -z "$GH_TOKEN" ]]; then
-            echo "::error::Missing SPHERES_ACTIONS_TOKEN. Check Repository secrets at https://github.com/orionopensoft/LoreOfOrion/settings/secrets/actions and run this workflow again."
+            echo "::error::Missing SPHERES_ACTION_TOKEN. Check Repository secrets at https://github.com/orionopensoft/LoreOfOrion/settings/secrets/actions and run this workflow again."
             exit 1
           fi
           gh workflow run pages.yml --repo orionopensoft/SpheresOfOrion --ref main -f publish=true
